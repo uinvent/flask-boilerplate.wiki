@@ -1,5 +1,6 @@
 # Flask Boilerplate
-I started this repository with goal to make a flask API developer life easier, thus not only I integrated libraries but I also covered a simple API implementation. 
+A repository with goal to make a flask API developer life easier, thus not only integrates libraries but also covered a simple API implementation.
+
 
 This is going to help me and others to focus more on API implementation instead of spending their time on setting up project infrastructure.
 
