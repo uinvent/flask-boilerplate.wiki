@@ -1,1 +1,0 @@
-Flask Boilerplate by uInvnet
