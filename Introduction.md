@@ -1,5 +1,7 @@
 # Flask Boilerplate
-I started this repository to make starting any new project easier than ever before, Thus tried to cover a simple API implementation in the boilerplate. This is going to help me and others to just focus on API implementation instead of thinking and spending a lot of time on setting up project infra.
+I started this repository with goal to make a flask API developer life easier, thus not only I integrated libraries but I also covered a simple API implementation. 
+
+This is going to help me and others to focus more on API implementation instead of spending their time on setting up project infrastructure.
 
 This project utilizes below libraries,
 1. Flask SqlAlchemy (Wrapper on SqlAlchemy)
@@ -8,10 +10,10 @@ This project utilizes below libraries,
 4. Gunicorn (Web Server)
 
 **Features**
-- Complete end to end implementation of a CRUD user story.
+- Complete end to end implementation of a CRUD user story. (PERSON)
 - It supports environment specific configuration using .env file.
-- Keeps isolation of concern to some extent using layered architecture, thus provides place to write new migrations, new data base models and API.
-- Gives brief example of serializing SqlAlchemy object to JSON.
+- Keeps isolation of concern to some extent using layered architecture, and provides place to write new database migrations, new data base models and APIs.
+- Utility methods and base classes for code re-usability.
 - Logging of web request and exceptions.
 
 **Future Plans**
